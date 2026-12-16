@@ -3,7 +3,7 @@
 source "https://rubygems.org"
 
 # Web
-gem "puma",          "~> 8.1"
+gem "puma",          "~> 8.2"
 gem "rackup",        "~> 2.2"
 gem "sinatra",       "~> 4.2"
 
@@ -16,7 +16,7 @@ gem "sqlite3",       "~> 2.10"
 # Nokogiri for parsing the server-rendered vehicle list page, Ferrum to
 # drive a bundled headless Chromium for the login (CF challenge + the
 # React form's JSON XHR), rufus-scheduler for the daily cron.
-gem "faraday",            "~> 2.15"
+gem "faraday",            "~> 2.16"
 gem "faraday-cookie_jar", "~> 0.0.7"
 gem "ferrum",             "~> 0.22"
 gem "http-cookie",        "~> 1.0"
@@ -33,5 +33,5 @@ group :test do
   gem "minitest", "~> 6.1"
   gem "minitest-reporters"
   gem "rack-test"
-  gem "webmock", "~> 4.3"
+  gem "webmock", "~> 4.4"
 end
