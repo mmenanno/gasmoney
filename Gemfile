@@ -33,5 +33,5 @@ group :test do
   gem "minitest", "~> 6.1"
   gem "minitest-reporters"
   gem "rack-test"
-  gem "webmock", "~> 4.4"
+  gem "webmock", "~> 6.0"
 end
