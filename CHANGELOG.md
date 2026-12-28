@@ -10,7 +10,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Security
 
-- Ruby 4.0.7 → 4.0.10, which fixes CVE-2026-132825 (heap buffer overflow in string case conversion) and six related Regexp and String memory-safety flaws.
+- Ruby 4.0.7 → 4.0.10, which fixes CVE-2026-132825 (heap buffer overflow in string case conversion) and six related Regexp and String memory-safety flaws. Also picks up the 4.0.8 and 4.0.9 Regexp compilation overflow fixes (CVE-2026-93577, CVE-2026-97229, CVE-2026-110264).
 - Puma 8.2.0 → 8.2.1, which stops a client streaming very small request chunks from stalling other connections ([GHSA-g9rf-rjhq-wqqj](https://github.com/puma/puma/security/advisories/GHSA-g9rf-rjhq-wqqj)).
 
 ### Changed
