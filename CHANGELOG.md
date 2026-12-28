@@ -6,6 +6,20 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [1.0.10] - 2026-12-28
+
+### Security
+
+- nokogiri 1.19.7 → 1.19.8, which includes the [December 23 security fixes](https://github.com/sparklemotion/nokogiri/releases/tag/v1.19.8).
+
+### Changed
+
+- csv 3.3.8 → 3.4.0.
+
+### Fixed
+
+- jemalloc now loads in the arm64 image. `LD_PRELOAD` pointed at the x86_64 library path, so arm64 containers logged a preload error and ran without it.
+
 ## [1.0.9] - 2026-12-27
 
 ### Security

@@ -85,7 +85,7 @@ ARG BUILD_VERSION=""
 ENV BUILD_SHA=$BUILD_SHA \
     BUILD_REF=$BUILD_REF \
     BUILD_VERSION=$BUILD_VERSION \
-    LD_PRELOAD=/usr/lib/x86_64-linux-gnu/libjemalloc.so.2 \
+    LD_PRELOAD=libjemalloc.so.2 \
     MALLOC_CONF=background_thread:true,dirty_decay_ms:1000,muzzy_decay_ms:1000
 
 COPY --link --from=gems   "${BUNDLE_PATH}" "${BUNDLE_PATH}"
