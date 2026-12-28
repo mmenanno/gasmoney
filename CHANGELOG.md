@@ -6,6 +6,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [1.0.9] - 2026-12-27
+
+### Security
+
+- Ruby 4.0.7 → 4.0.10, which fixes CVE-2026-132825 (heap buffer overflow in string case conversion) and six related Regexp and String memory-safety flaws.
+- Puma 8.2.0 → 8.2.1, which stops a client streaming very small request chunks from stalling other connections ([GHSA-g9rf-rjhq-wqqj](https://github.com/puma/puma/security/advisories/GHSA-g9rf-rjhq-wqqj)).
+
+### Changed
+
+- sqlite3 2.10.2 → 2.11.0 (vendored SQLite 3.55.0), Faraday 2.16.0 → 2.17.0, csv 3.3.7 → 3.3.8, plus transitive updates.
+- webmock 4.4.1 → 6.0.0 (test only).
+
 ## [1.0.0] - 2026-05-02
 
 First stable release. No functional change versus 0.10.10 — the bump signals that the feature set has stabilised after the 0.10.x polish cycle. From here, semver applies normally (breaking changes go to 2.0.0, additions to 1.x.0, fixes to 1.0.x).
