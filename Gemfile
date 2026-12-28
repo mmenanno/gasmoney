@@ -9,7 +9,7 @@ gem "sinatra",       "~> 4.2"
 
 # Data
 gem "activerecord",  "~> 8.1"
-gem "csv",           "~> 3.3"
+gem "csv",           "~> 3.4"
 gem "sqlite3",       "~> 2.11"
 
 # GasBuddy auto-sync: Faraday for the HTTP client + cookie persistence,
